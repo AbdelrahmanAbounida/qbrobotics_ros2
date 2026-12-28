@@ -1,14 +1,14 @@
 # qb SoftHand — ROS 2
 
 <p align="center">
-  <img src="qbhand-ros/qb_hand_media/render.png" alt="qb SoftHand mounted on a robotic arm" width="650" />
+  <img src="assets/showcase.png" alt="qb SoftHand project showcase" width="900" />
 </p>
 
 <p align="center">
   ROS 2 workspace for qbrobotics qb SoftHand device control, visualization, and Gazebo experiments.
 </p>
 
-> **Project status:** Research/integration workspace, not an official qbrobotics release. The image above is a temporary robot render; see the [project documentation](https://qbroboticsros2.mintlify.app/introduction) for a video demonstration.
+> **Project status:** Research/integration workspace, not an official qbrobotics release. See the [project documentation](https://qbroboticsros2.mintlify.app/introduction) for a video demonstration.
 
 ## Overview
 
