@@ -1,7 +1,7 @@
 # qb SoftHand — ROS 2
 
 <p align="center">
-  <img src="assets/showcase.png" alt="qb SoftHand project showcase" width="900" />
+  <img src="qbrobotics.gif" alt="qb SoftHand project showcase" width="900" />
 </p>
 
 <p align="center">
